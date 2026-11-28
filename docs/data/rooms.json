@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T10:02:38.189Z",
+  "lastUpdated": "2026-11-28T18:12:21.095Z",
   "total": 323,
   "rooms": [
     {
@@ -1605,24 +1605,6 @@
       "url": "https://www.ur-net.go.jp/chintai/kanto/kanagawa/40_1040_room.html?JKSS=000711406"
     },
     {
-      "key": "40_104_000709503",
-      "danchiId": "40_104_0",
-      "area": "藤沢市",
-      "pref": "神奈川県",
-      "danchiNm": "善行",
-      "place": "藤沢市善行団地1-1ほか",
-      "traffic": "<li>小田急江ノ島線「善行」駅 徒歩11～19分 又はバス4～8分 徒歩1～5分</li>",
-      "building": "7-9号棟",
-      "roomNo": "503号室",
-      "rent": "62,500円",
-      "commonfee": "3,300円",
-      "type": "3DK",
-      "floor": "5階",
-      "floorspace": "50㎡",
-      "madoriImg": "https://sumai.r6.ur-net.go.jp//chintai/recruit/ArrNormal/10/40104/0070009/E3br/RA/Image/40_104_0-07-0009_E3br_RA_01_00007.gif",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/kanagawa/40_1040_room.html?JKSS=000709503"
-    },
-    {
       "key": "40_257_000000301",
       "danchiId": "40_257_0",
       "area": "藤沢市",
@@ -3135,6 +3117,42 @@
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6260_room.html?JKSS=000040405"
     },
     {
+      "key": "20_213_000010403",
+      "danchiId": "20_213_0",
+      "area": "立川市",
+      "pref": "市部",
+      "danchiNm": "立川幸町",
+      "place": "立川市幸町4-52-1",
+      "traffic": "<li>多摩都市モノレール「玉川上水」駅 徒歩15～21分</li><li>西武拝島線「東大和市」駅 徒歩16～21分</li><li>JR中央線「立川」駅バス20分 徒歩3～6分</li>",
+      "building": "10号棟",
+      "roomNo": "403号室",
+      "rent": "59,600円",
+      "commonfee": "2,950円",
+      "type": "2DK",
+      "floor": "4階",
+      "floorspace": "41㎡",
+      "madoriImg": "https://sumai.r6.ur-net.go.jp//chintai/recruit/ArrNormal/10/20213/0000010/C1cr/RA/Image/20_213_0-00-0010_C1cr_RA_01_00006.gif",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2130_room.html?JKSS=000010403"
+    },
+    {
+      "key": "20_213_000016406",
+      "danchiId": "20_213_0",
+      "area": "立川市",
+      "pref": "市部",
+      "danchiNm": "立川幸町",
+      "place": "立川市幸町4-52-1",
+      "traffic": "<li>多摩都市モノレール「玉川上水」駅 徒歩15～21分</li><li>西武拝島線「東大和市」駅 徒歩16～21分</li><li>JR中央線「立川」駅バス20分 徒歩3～6分</li>",
+      "building": "16号棟",
+      "roomNo": "406号室",
+      "rent": "79,800円",
+      "commonfee": "2,950円",
+      "type": "3DK",
+      "floor": "4階",
+      "floorspace": "56㎡",
+      "madoriImg": "https://chintai.r6.ur-net.go.jp/chintai/img_madori/20/20_213/20_213_0-00-0016_E3bf_RA_01_00003_s.gif",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2130_room.html?JKSS=000016406"
+    },
+    {
       "key": "20_367_000380303",
       "danchiId": "20_367_0",
       "area": "立川市",
@@ -3187,24 +3205,6 @@
       "floorspace": "90㎡",
       "madoriImg": "https://sumai.r6.ur-net.go.jp//chintai/recruit/ArrNormal/10/20367/0000041/Az/RA/Image/20_367_0-00-0041_Az_RA_01_00004.gif",
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3670_room.html?JKSS=000410302"
-    },
-    {
-      "key": "20_213_000016406",
-      "danchiId": "20_213_0",
-      "area": "立川市",
-      "pref": "市部",
-      "danchiNm": "立川幸町",
-      "place": "立川市幸町4-52-1",
-      "traffic": "<li>多摩都市モノレール「玉川上水」駅 徒歩15～21分</li><li>西武拝島線「東大和市」駅 徒歩16～21分</li><li>JR中央線「立川」駅バス20分 徒歩3～6分</li>",
-      "building": "16号棟",
-      "roomNo": "406号室",
-      "rent": "79,800円",
-      "commonfee": "2,950円",
-      "type": "3DK",
-      "floor": "4階",
-      "floorspace": "56㎡",
-      "madoriImg": "https://chintai.r6.ur-net.go.jp/chintai/img_madori/20/20_213/20_213_0-00-0016_E3bf_RA_01_00003_s.gif",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2130_room.html?JKSS=000016406"
     },
     {
       "key": "20_597_000190201",
