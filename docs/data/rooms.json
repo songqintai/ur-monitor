@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-18T11:04:00.311Z",
-  "total": 319,
+  "lastUpdated": "2026-12-18T17:35:29.362Z",
+  "total": 320,
   "rooms": [
     {
       "key": "20_710_000004211",
@@ -2053,6 +2053,24 @@
       "floorspace": "47㎡",
       "madoriImg": "https://chintai.r6.ur-net.go.jp/chintai/img_madori/30/30_181/30_181_0-16-0015_3B_RA_01_00009_s.gif",
       "url": "https://www.ur-net.go.jp/chintai/kanto/chiba/30_1810_room.html?JKSS=016015504"
+    },
+    {
+      "key": "30_258_404121003",
+      "danchiId": "30_258_0",
+      "area": "千葉市美浜区",
+      "pref": "千葉県",
+      "danchiNm": "真砂第一",
+      "place": "千葉市美浜区真砂4ほか",
+      "traffic": "<li>JR京葉線「検見川浜」駅 徒歩5～12分</li><li>JR総武線「新検見川」駅バス6分 徒歩2～7分</li><li>京成千葉線「検見川」駅 徒歩20～28分</li>",
+      "building": "4-4-12号棟",
+      "roomNo": "1003号室",
+      "rent": "54,800円",
+      "commonfee": "2,850円",
+      "type": "1DK",
+      "floor": "10階",
+      "floorspace": "33㎡",
+      "madoriImg": "https://chintai.r6.ur-net.go.jp/chintai/img_madori/30/30_258/30_258_4-04-0012_A1bf_RA_01_00008_s.gif",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/chiba/30_2580_room.html?JKSS=404121003"
     },
     {
       "key": "30_239_204080404",
