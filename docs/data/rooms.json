@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-20T12:00:05.110Z",
-  "total": 334,
+  "lastUpdated": "2026-12-20T17:12:09.380Z",
+  "total": 335,
   "rooms": [
     {
       "key": "20_710_000004211",
@@ -5851,6 +5851,24 @@
       "floorspace": "54㎡",
       "madoriImg": "https://chintai.r6.ur-net.go.jp/chintai/img_madori/50/50_180/50_180_0-02-0019_3D_RA_01_00005_s.gif",
       "url": "https://www.ur-net.go.jp/chintai/kanto/saitama/50_1800_room.html?JKSS=002190208"
+    },
+    {
+      "key": "50_236_000160406",
+      "danchiId": "50_236_0",
+      "area": "鶴ヶ島市",
+      "pref": "埼玉県",
+      "danchiNm": "かわつるグリーンタウン　松ヶ丘",
+      "place": "鶴ヶ島市松ヶ丘4-1",
+      "traffic": "<li>東武東上線「鶴ケ島」駅バス3分 徒歩1～4分</li><li>東武東上線「鶴ケ島」駅 徒歩19～23分</li><li>JR川越線「笠幡」駅バス18分 徒歩8～12分</li>",
+      "building": "16号棟",
+      "roomNo": "406号室",
+      "rent": "",
+      "commonfee": "3,000円",
+      "type": "3LDK",
+      "floor": "4階",
+      "floorspace": "69㎡",
+      "madoriImg": "https://chintai.r6.ur-net.go.jp/chintai/img_madori/50/50_236/50_236_0-00-0016_Cf_RA_01_00006_s.gif",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/saitama/50_2360_room.html?JKSS=000160406"
     },
     {
       "key": "50_236_000160301",
