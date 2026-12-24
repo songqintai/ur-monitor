@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-24T11:18:30.511Z",
-  "total": 307,
+  "lastUpdated": "2026-12-24T18:33:32.840Z",
+  "total": 309,
   "rooms": [
     {
       "key": "20_710_000004808",
@@ -1119,6 +1119,24 @@
       "url": "https://www.ur-net.go.jp/chintai/kanto/kanagawa/40_1710_room.html?JKSS=003030706"
     },
     {
+      "key": "40_171_003110802",
+      "danchiId": "40_171_0",
+      "area": "川崎市麻生区",
+      "pref": "神奈川県",
+      "danchiNm": "虹ヶ丘",
+      "place": "川崎市麻生区虹ケ丘2-2ほか",
+      "traffic": "<li>東急田園都市線「あざみ野」駅バス10分　徒歩2～7分</li><li>東急田園都市線「たまプラーザ」駅バス12分　徒歩2～7分</li><li>小田急小田原線「新百合ヶ丘」駅バス16分　徒歩3～8分</li>",
+      "building": "3-11号棟",
+      "roomNo": "802号室",
+      "rent": "78,100円",
+      "commonfee": "3,800円",
+      "type": "1LDK",
+      "floor": "8階",
+      "floorspace": "43㎡",
+      "madoriImg": "https://chintai.r6.ur-net.go.jp/chintai/img_madori/40/40_171/40_171_0-03-0011_105f_RA_01_00014_s.gif",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/kanagawa/40_1710_room.html?JKSS=003110802"
+    },
+    {
       "key": "40_171_003050701",
       "danchiId": "40_171_0",
       "area": "川崎市麻生区",
@@ -1155,22 +1173,22 @@
       "url": "https://www.ur-net.go.jp/chintai/kanto/kanagawa/40_1710_room.html?JKSS=002120504"
     },
     {
-      "key": "40_171_002120202",
-      "danchiId": "40_171_0",
+      "key": "40_419_000030305",
+      "danchiId": "40_419_0",
       "area": "川崎市麻生区",
       "pref": "神奈川県",
-      "danchiNm": "虹ヶ丘",
-      "place": "川崎市麻生区虹ケ丘2-2ほか",
-      "traffic": "<li>東急田園都市線「あざみ野」駅バス10分　徒歩2～7分</li><li>東急田園都市線「たまプラーザ」駅バス12分　徒歩2～7分</li><li>小田急小田原線「新百合ヶ丘」駅バス16分　徒歩3～8分</li>",
-      "building": "2-12号棟",
-      "roomNo": "202号室",
-      "rent": "87,900円",
-      "commonfee": "3,800円",
-      "type": "3K",
-      "floor": "2階",
-      "floorspace": "49㎡",
-      "madoriImg": "https://sumai.r6.ur-net.go.jp//chintai/recruit/ArrNormal/10/40171/0020012/3Af/RA/Image/40_171_0-02-0012_3Af_RA_01_00013.gif",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/kanagawa/40_1710_room.html?JKSS=002120202"
+      "danchiNm": "百合ヶ丘みずき街",
+      "place": "川崎市麻生区百合丘3ほか",
+      "traffic": "<li>小田急小田原線「百合ヶ丘」駅 徒歩12～15分</li><li>小田急小田原線「新百合ヶ丘」駅 徒歩15～18分</li><li>小田急小田原線「読売ランド前」駅 徒歩26～28分</li>",
+      "building": "3号棟",
+      "roomNo": "305号室",
+      "rent": "140,000円",
+      "commonfee": "5,700円",
+      "type": "2LDK",
+      "floor": "3階",
+      "floorspace": "60㎡",
+      "madoriImg": "https://chintai.r6.ur-net.go.jp/chintai/img_madori/40/40_419/40_419_0-00-0003_2Lv_RA_01_00007_s.gif",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/kanagawa/40_4190_room.html?JKSS=000030305"
     },
     {
       "key": "40_386_000000312",
@@ -1659,6 +1677,24 @@
       "url": "https://www.ur-net.go.jp/chintai/kanto/kanagawa/40_1500_room.html?JKSS=000121407"
     },
     {
+      "key": "40_150_000110502",
+      "danchiId": "40_150_0",
+      "area": "秦野市",
+      "pref": "神奈川県",
+      "danchiNm": "下大槻",
+      "place": "秦野市下大槻410",
+      "traffic": "<li>小田急小田原線「東海大学前」駅バス6分 徒歩2～10分</li><li>小田急小田原線「鶴巻温泉」駅バス12分 徒歩2～10分</li><li>JR東海道本線「平塚」駅バス29分 徒歩4～13分</li>",
+      "building": "1-10号棟",
+      "roomNo": "502号室",
+      "rent": "42,100円",
+      "commonfee": "2,900円",
+      "type": "1LDK",
+      "floor": "5階",
+      "floorspace": "43㎡",
+      "madoriImg": "https://chintai.r6.ur-net.go.jp/chintai/img_madori/40/40_150/40_150_0-01-0010_B1cy_RA_01_00005_s.gif",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/kanagawa/40_1500_room.html?JKSS=000110502"
+    },
+    {
       "key": "40_150_000203103",
       "danchiId": "40_150_0",
       "area": "秦野市",
@@ -1927,24 +1963,6 @@
       "floorspace": "33㎡",
       "madoriImg": "https://chintai.r6.ur-net.go.jp/chintai/img_madori/30/30_258/30_258_4-04-0004_A1cf_RA_01_00008_s.gif",
       "url": "https://www.ur-net.go.jp/chintai/kanto/chiba/30_2580_room.html?JKSS=404041003"
-    },
-    {
-      "key": "30_258_516030505",
-      "danchiId": "30_258_0",
-      "area": "千葉市美浜区",
-      "pref": "千葉県",
-      "danchiNm": "真砂第一",
-      "place": "千葉市美浜区真砂4ほか",
-      "traffic": "<li>JR京葉線「検見川浜」駅 徒歩5～12分</li><li>JR総武線「新検見川」駅バス6分 徒歩2～7分</li><li>京成千葉線「検見川」駅 徒歩20～28分</li>",
-      "building": "5-16-3号棟",
-      "roomNo": "505号室",
-      "rent": "66,800円",
-      "commonfee": "2,850円",
-      "type": "2DK",
-      "floor": "5階",
-      "floorspace": "43㎡",
-      "madoriImg": "https://chintai.r6.ur-net.go.jp/chintai/img_madori/30/30_258/30_258_5-16-0003_C3cf_RA_01_00008_s.gif",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/chiba/30_2580_room.html?JKSS=516030505"
     },
     {
       "key": "30_265_003010303",
@@ -2559,6 +2577,24 @@
       "url": "https://www.ur-net.go.jp/chintai/kanto/chiba/30_5580_room.html?JKSS=000250107"
     },
     {
+      "key": "30_358_005020102",
+      "danchiId": "30_358_0",
+      "area": "印西市",
+      "pref": "千葉県",
+      "danchiNm": "千葉ニュータウン内野",
+      "place": "印西市内野2-5ほか",
+      "traffic": "<li>北総鉄道「千葉ニュータウン中央」駅バス3分 徒歩2～6分</li><li>北総鉄道「印西牧の原」駅 徒歩55～60分</li><li>北総鉄道「小室」駅 徒歩94～98分</li>",
+      "building": "5-2号棟",
+      "roomNo": "102号室",
+      "rent": "59,400円",
+      "commonfee": "6,500円",
+      "type": "3K",
+      "floor": "1階",
+      "floorspace": "53㎡",
+      "madoriImg": "https://chintai.r6.ur-net.go.jp/chintai/img_madori/30/30_358/30_358_0-05-0002_D_RA_01_00008_s.gif",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/chiba/30_3580_room.html?JKSS=005020102"
+    },
+    {
       "key": "30_358_005050402",
       "danchiId": "30_358_0",
       "area": "印西市",
@@ -2575,6 +2611,24 @@
       "floorspace": "100㎡",
       "madoriImg": "https://chintai.r6.ur-net.go.jp/chintai/img_madori/30/30_358/30_358_0-05-0005_Q_RA_01_00010_s.gif",
       "url": "https://www.ur-net.go.jp/chintai/kanto/chiba/30_3580_room.html?JKSS=005050402"
+    },
+    {
+      "key": "30_412_106160104",
+      "danchiId": "30_412_0",
+      "area": "印西市",
+      "pref": "千葉県",
+      "danchiNm": "千葉ニュータウン高花",
+      "place": "印西市高花1-6",
+      "traffic": "<li>北総鉄道「千葉ニュータウン中央」駅バス6分 徒歩5～7分</li><li>北総鉄道「印西牧の原」駅 徒歩43～45分</li><li>JR成田線「木下」駅 徒歩73～78分</li>",
+      "building": "1-6-16号棟",
+      "roomNo": "104号室",
+      "rent": "73,700円",
+      "commonfee": "4,900円",
+      "type": "3LDK",
+      "floor": "1階",
+      "floorspace": "72㎡",
+      "madoriImg": "https://sumai.r6.ur-net.go.jp//chintai/recruit/ArrNormal/10/30412/1060016/Hr/RA/Image/30_412_1-06-0016_Hr_RA_01_00005.gif",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/chiba/30_4120_room.html?JKSS=106160104"
     },
     {
       "key": "30_321_105020408",
@@ -2919,22 +2973,22 @@
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5800_room.html?JKSS=000040506"
     },
     {
-      "key": "20_367_000046205",
-      "danchiId": "20_367_0",
+      "key": "20_213_000026707",
+      "danchiId": "20_213_0",
       "area": "立川市",
       "pref": "市部",
-      "danchiNm": "立川一番町東",
-      "place": "立川市一番町6-8-1ほか",
-      "traffic": "<li>西武拝島線「西武立川」駅 徒歩15～19分 またはバス4分 徒歩3～7分</li><li>JR青梅線「昭島」駅バス9分 徒歩3～7分</li><li>JR中央線「立川」駅バス20分 徒歩3～7分</li>",
-      "building": "46号棟",
-      "roomNo": "205号室",
-      "rent": "87,800円",
-      "commonfee": "4,300円",
-      "type": "3LDK",
-      "floor": "2階",
-      "floorspace": "61㎡",
-      "madoriImg": "https://sumai.r6.ur-net.go.jp//chintai/recruit/ArrNormal/10/20367/0000046/Cm/RA/Image/20_367_0-00-0046_Cm_RA_01_00007.gif",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3670_room.html?JKSS=000046205"
+      "danchiNm": "立川幸町",
+      "place": "立川市幸町4-52-1",
+      "traffic": "<li>多摩都市モノレール「玉川上水」駅 徒歩15～21分</li><li>西武拝島線「東大和市」駅 徒歩16～21分</li><li>JR中央線「立川」駅バス20分 徒歩3～6分</li>",
+      "building": "26号棟",
+      "roomNo": "707号室",
+      "rent": "89,500円",
+      "commonfee": "3,400円",
+      "type": "1LDK",
+      "floor": "7階",
+      "floorspace": "54㎡",
+      "madoriImg": "https://chintai.r6.ur-net.go.jp/chintai/img_madori/20/20_213/20_213_0-00-0026_1Br_RA_01_00005_s.gif",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2130_room.html?JKSS=000026707"
     },
     {
       "key": "20_367_000310001",
@@ -2953,24 +3007,6 @@
       "floorspace": "92㎡",
       "madoriImg": "https://chintai.r6.ur-net.go.jp/chintai/img_madori/20/20_367/20_367_0-00-0031_CG_RA_01_00003_s.gif",
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3670_room.html?JKSS=000310001"
-    },
-    {
-      "key": "20_213_000026707",
-      "danchiId": "20_213_0",
-      "area": "立川市",
-      "pref": "市部",
-      "danchiNm": "立川幸町",
-      "place": "立川市幸町4-52-1",
-      "traffic": "<li>多摩都市モノレール「玉川上水」駅 徒歩15～21分</li><li>西武拝島線「東大和市」駅 徒歩16～21分</li><li>JR中央線「立川」駅バス20分 徒歩3～6分</li>",
-      "building": "26号棟",
-      "roomNo": "707号室",
-      "rent": "89,500円",
-      "commonfee": "3,400円",
-      "type": "1LDK",
-      "floor": "7階",
-      "floorspace": "54㎡",
-      "madoriImg": "https://chintai.r6.ur-net.go.jp/chintai/img_madori/20/20_213/20_213_0-00-0026_1Br_RA_01_00005_s.gif",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2130_room.html?JKSS=000026707"
     },
     {
       "key": "20_132_000018404",
