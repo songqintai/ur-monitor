@@ -63,17 +63,18 @@ GitHub Pages 网站自动跟着更新。不需要你做任何操作。
 两套代码可以同时存在，互不影响——`docs/` 文件夹是专门给 GitHub Pages 用的，
 不会干扰你本地跑 `node server.js` 的用法。
 
-## 修改刷新时间
+## 修改刷新时间 / 准时触发
 
-改 `.github/workflows/fetch-data.yml` 里的 cron 表达式。注意 GitHub Actions
-的 cron 用的是 **UTC 时间**，日本时间(JST)是 UTC+9：
+GitHub 自带的 `schedule` 触发器在平台繁忙时会被延后甚至丢弃（实测设成每小时，平均 6.6 小时才跑一次），
+所以现在的触发方式是：
 
-```yaml
-schedule:
-  - cron: '0 15 * * *'  # UTC 15:00 = JST 次日 0:00
-```
+- **主力**：Supabase pg_cron 每小时整点调用 GitHub 的 `workflow_dispatch` API。
+  配置方法见 [supabase/cron.sql](./supabase/cron.sql)（需要一个只有 Actions 权限的 Fine-grained token）。
+  想改频率就改那里的 cron 表达式重新执行。
+- **兜底**：`.github/workflows/fetch-data.yml` 里的 `schedule`（每小时第17分钟）。
+  数据 40 分钟内刚更新过就自动跳过，不会重复抓取。
 
-比如想改成每天 JST 早上7点：`UTC 22:00` → `cron: '0 22 * * *'`
+注意两边的 cron 用的都是 **UTC 时间**，日本时间(JST)是 UTC+9。
 
 ## 新房源邮件提醒
 

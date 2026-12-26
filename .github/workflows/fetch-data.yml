@@ -1,10 +1,16 @@
 name: 每小时抓取UR房源数据
 
+# 触发方式:
+#   1. 主力: Supabase pg_cron 每小时整点调用 workflow_dispatch API（见 supabase/cron.sql）
+#      GitHub 自带的 schedule 在平台繁忙时经常被延后甚至丢弃，实测平均 6.6 小时才跑一次，所以不能只靠它
+#   2. 兜底: GitHub schedule，每小时第17分钟（避开整点高峰）。
+#      如果数据在 SKIP_IF_UPDATED_WITHIN_MIN 分钟内刚被更新过（说明主力触发已经跑过），就直接跳过
+#   3. 手动: GitHub 网页上点 "Run workflow"
 on:
   schedule:
-    # cron 用的是 UTC 时间，'0 * * * *' 表示每小时的第0分钟触发一次
-    - cron: '0 * * * *'
-  workflow_dispatch: {} # 允许在 GitHub 网页上手动点一下触发，方便测试
+    # cron 用的是 UTC 时间，'17 * * * *' 表示每小时的第17分钟
+    - cron: '17 * * * *'
+  workflow_dispatch: {}
 
 # 需要写权限才能把抓到的数据提交回仓库
 permissions:
@@ -15,25 +21,46 @@ concurrency:
   group: fetch-data
   cancel-in-progress: false
 
+env:
+  SKIP_IF_UPDATED_WITHIN_MIN: '40'
+
 jobs:
   fetch:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - name: 检出仓库代码
         uses: actions/checkout@v4
 
+      - name: 推送前先同步一次远程最新代码（防止push冲突）
+        run: git pull --ff-only origin main
+
+      - name: 兜底触发时，数据刚更新过就跳过
+        id: guard
+        if: github.event_name == 'schedule'
+        run: |
+          node -e '
+            const fs = require("fs");
+            let last = 0;
+            try { last = Date.parse(JSON.parse(fs.readFileSync("docs/data/rooms.json", "utf-8")).lastUpdated) || 0; } catch {}
+            const ageMin = (Date.now() - last) / 60000;
+            const skip = ageMin < Number(process.env.SKIP_IF_UPDATED_WITHIN_MIN);
+            console.log(`上次更新是 ${ageMin.toFixed(0)} 分钟前，${skip ? "跳过本次" : "继续抓取"}`);
+            fs.appendFileSync(process.env.GITHUB_OUTPUT, `skip=${skip}\n`);
+          '
+
       - name: 设置 Node.js
+        if: steps.guard.outputs.skip != 'true'
         uses: actions/setup-node@v4
         with:
           node-version: '22'
 
       - name: 安装依赖
+        if: steps.guard.outputs.skip != 'true'
         run: npm install
 
-      - name: 推送前先同步一次远程最新代码（防止push冲突）
-        run: git pull --ff-only origin main
-
       - name: 抓取数据
+        if: steps.guard.outputs.skip != 'true'
         run: node scripts/fetchData.js
         env:
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
@@ -41,6 +68,7 @@ jobs:
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
 
       - name: 提交更新后的数据文件
+        if: steps.guard.outputs.skip != 'true'
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: '自动更新房源数据 (每小时定时任务)'
