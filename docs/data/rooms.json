@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-27T11:02:52.752Z",
-  "total": 361,
+  "lastUpdated": "2026-12-27T12:02:57.922Z",
+  "total": 364,
   "rooms": [
     {
       "key": "20_569_000021211",
@@ -1245,6 +1245,24 @@
       "url": "https://www.ur-net.go.jp/chintai/kanto/kanagawa/40_3410_room.html?JKSS=000010418"
     },
     {
+      "key": "40_406_000010504",
+      "danchiId": "40_406_0",
+      "area": "川崎市多摩区",
+      "pref": "神奈川県",
+      "danchiNm": "コンフォール菅仙谷",
+      "place": "川崎市多摩区菅仙谷2-9-1",
+      "traffic": "<li>京王相模原線「京王稲田堤」駅 徒歩11分</li><li>JR南武線「稲田堤」駅 徒歩14～15分</li><li>小田急小田原線「読売ランド前」駅バス9分 徒歩3分</li>",
+      "building": "1号棟",
+      "roomNo": "504号室",
+      "rent": "112,900円",
+      "commonfee": "6,800円",
+      "type": "1LDK",
+      "floor": "5階",
+      "floorspace": "54㎡",
+      "madoriImg": "https://chintai.r6.ur-net.go.jp/chintai/img_madori/40/40_406/40_406_0-00-0001_F_RA_01_00003_s.gif",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/kanagawa/40_4060_room.html?JKSS=000010504"
+    },
+    {
       "key": "40_241_000050408",
       "danchiId": "40_241_0",
       "area": "川崎市多摩区",
@@ -1279,6 +1297,24 @@
       "floorspace": "95㎡",
       "madoriImg": "https://sumai.r6.ur-net.go.jp//chintai/recruit/ArrNormal/10/40226/0000006/G/RA/Image/40_226_0-00-0006_G_RA_01_00005.gif",
       "url": "https://www.ur-net.go.jp/chintai/kanto/kanagawa/40_2260_room.html?JKSS=000060301"
+    },
+    {
+      "key": "40_322_000000306",
+      "danchiId": "40_322_0",
+      "area": "川崎市宮前区",
+      "pref": "神奈川県",
+      "danchiNm": "アーバンハイツ菅生ヶ丘",
+      "place": "川崎市宮前区菅生ケ丘34-1ほか",
+      "traffic": "<li>小田急小田原線「生田」駅バス11分 徒歩4分</li><li>東急田園都市線「溝の口」駅バス21分 徒歩4分</li>",
+      "building": "",
+      "roomNo": "306号室",
+      "rent": "115,300円",
+      "commonfee": "7,400円",
+      "type": "3DK",
+      "floor": "3階",
+      "floorspace": "76㎡",
+      "madoriImg": "https://chintai.r6.ur-net.go.jp/chintai/img_madori/40/40_322/40_322_0-00-0000_Jf_RA_01_00006_s.gif",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/kanagawa/40_3220_room.html?JKSS=000000306"
     },
     {
       "key": "40_171_003140402",
@@ -1369,6 +1405,24 @@
       "floorspace": "49㎡",
       "madoriImg": "https://sumai.r6.ur-net.go.jp//chintai/recruit/ArrNormal/10/40171/0020012/3Af/RA/Image/40_171_0-02-0012_3Af_RA_01_00013.gif",
       "url": "https://www.ur-net.go.jp/chintai/kanto/kanagawa/40_1710_room.html?JKSS=002120202"
+    },
+    {
+      "key": "40_419_000030305",
+      "danchiId": "40_419_0",
+      "area": "川崎市麻生区",
+      "pref": "神奈川県",
+      "danchiNm": "百合ヶ丘みずき街",
+      "place": "川崎市麻生区百合丘3ほか",
+      "traffic": "<li>小田急小田原線「百合ヶ丘」駅 徒歩12～15分</li><li>小田急小田原線「新百合ヶ丘」駅 徒歩15～18分</li><li>小田急小田原線「読売ランド前」駅 徒歩26～28分</li>",
+      "building": "3号棟",
+      "roomNo": "305号室",
+      "rent": "140,000円",
+      "commonfee": "5,700円",
+      "type": "2LDK",
+      "floor": "3階",
+      "floorspace": "60㎡",
+      "madoriImg": "https://chintai.r6.ur-net.go.jp/chintai/img_madori/40/40_419/40_419_0-00-0003_2Lv_RA_01_00007_s.gif",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/kanagawa/40_4190_room.html?JKSS=000030305"
     },
     {
       "key": "40_350_000150101",
