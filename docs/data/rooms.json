@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T12:02:57.922Z",
+  "lastUpdated": "2026-12-27T13:29:02.235Z",
   "total": 364,
   "rooms": [
     {
@@ -2253,22 +2253,22 @@
       "url": "https://www.ur-net.go.jp/chintai/kanto/chiba/30_1810_room.html?JKSS=008004502"
     },
     {
-      "key": "30_239_208010906",
+      "key": "30_239_208080304",
       "danchiId": "30_239_0",
       "area": "千葉市美浜区",
       "pref": "千葉県",
       "danchiNm": "高洲第一",
       "place": "千葉市美浜区高洲2ほか",
       "traffic": "<li>JR京葉線「稲毛海岸」駅 徒歩6～20分</li><li>JR総武線「稲毛」駅バス5分 徒歩7分</li><li>京成千葉線「みどり台」駅 徒歩22～33分</li><li>京成千葉線「京成稲毛」駅 徒歩20～28分</li>",
-      "building": "2-8-1号棟",
-      "roomNo": "906号室",
-      "rent": "42,800円",
+      "building": "2-8-8号棟",
+      "roomNo": "304号室",
+      "rent": "51,800円",
       "commonfee": "3,900円",
-      "type": "1DK",
-      "floor": "9階",
+      "type": "1K",
+      "floor": "3階",
       "floorspace": "32㎡",
-      "madoriImg": "https://sumai.r6.ur-net.go.jp//chintai/recruit/ArrNormal/10/30239/2080001/1Am/RA/Image/30_239_2-08-0001_1Am_RA_01_00008.gif",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/chiba/30_2390_room.html?JKSS=208010906"
+      "madoriImg": "https://sumai.r6.ur-net.go.jp//chintai/recruit/ArrNormal/10/30239/2080008/1B9m/RA/Image/30_239_2-08-0008_1B9m_RA_01_00023.gif",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/chiba/30_2390_room.html?JKSS=208080304"
     },
     {
       "key": "30_239_208080630",
