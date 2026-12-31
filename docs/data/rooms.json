@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-31T11:02:49.102Z",
-  "total": 282,
+  "lastUpdated": "2026-12-31T12:02:50.524Z",
+  "total": 279,
   "rooms": [
     {
       "key": "20_525_000080204",
@@ -2001,22 +2001,22 @@
       "url": "https://www.ur-net.go.jp/chintai/kanto/chiba/30_2110_room.html?JKSS=103016403"
     },
     {
-      "key": "30_330_00A040710",
-      "danchiId": "30_330_0",
+      "key": "30_151_000703506",
+      "danchiId": "30_151_0",
       "area": "船橋市",
       "pref": "千葉県",
-      "danchiNm": "千葉ニュータウン小室ハイランド",
-      "place": "船橋市小室町906ほか",
-      "traffic": "<li>北総鉄道「小室」駅 徒歩4～6分</li><li>北総鉄道「白井」駅 徒歩32～34分</li><li>北総鉄道「西白井」駅 徒歩60～62分</li>",
-      "building": "A-4号棟",
-      "roomNo": "710号室",
-      "rent": "58,800円",
-      "commonfee": "4,000円",
-      "type": "2DK",
-      "floor": "7階",
-      "floorspace": "46㎡",
-      "madoriImg": "https://chintai.r6.ur-net.go.jp/chintai/img_madori/30/30_330/30_330_0-0A-0004_2A_RA_01_00008_s.gif",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/chiba/30_3300_room.html?JKSS=00A040710"
+      "danchiNm": "習志野台",
+      "place": "船橋市習志野台3-5ほか",
+      "traffic": "<li>京成松戸線「北習志野」駅 徒歩9～18分</li><li>東葉高速線「北習志野」駅 徒歩9～15分</li><li>東葉高速線「船橋日大前」駅 徒歩14～24分</li><li>京成松戸線「習志野」駅 徒歩15～26分</li>",
+      "building": "7-3号棟",
+      "roomNo": "506号室",
+      "rent": "61,400円",
+      "commonfee": "2,450円",
+      "type": "3DK",
+      "floor": "5階",
+      "floorspace": "50㎡",
+      "madoriImg": "https://sumai.r6.ur-net.go.jp//chintai/recruit/ArrNormal/10/30151/0070003/E2bf/RA/Image/30_151_0-07-0003_E2bf_RA_01_00005.gif",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/chiba/30_1510_room.html?JKSS=000703506"
     },
     {
       "key": "30_330_00A030506",
@@ -2035,24 +2035,6 @@
       "floorspace": "59㎡",
       "madoriImg": "https://chintai.r6.ur-net.go.jp/chintai/img_madori/30/30_330/30_330_0-0A-0003_3Af_RA_01_00005_s.gif",
       "url": "https://www.ur-net.go.jp/chintai/kanto/chiba/30_3300_room.html?JKSS=00A030506"
-    },
-    {
-      "key": "30_151_000703506",
-      "danchiId": "30_151_0",
-      "area": "船橋市",
-      "pref": "千葉県",
-      "danchiNm": "習志野台",
-      "place": "船橋市習志野台3-5ほか",
-      "traffic": "<li>京成松戸線「北習志野」駅 徒歩9～18分</li><li>東葉高速線「北習志野」駅 徒歩9～15分</li><li>東葉高速線「船橋日大前」駅 徒歩14～24分</li><li>京成松戸線「習志野」駅 徒歩15～26分</li>",
-      "building": "7-3号棟",
-      "roomNo": "506号室",
-      "rent": "61,400円",
-      "commonfee": "2,450円",
-      "type": "3DK",
-      "floor": "5階",
-      "floorspace": "50㎡",
-      "madoriImg": "https://sumai.r6.ur-net.go.jp//chintai/recruit/ArrNormal/10/30151/0070003/E2bf/RA/Image/30_151_0-07-0003_E2bf_RA_01_00005.gif",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/chiba/30_1510_room.html?JKSS=000703506"
     },
     {
       "key": "30_425_002160101",
@@ -4449,24 +4431,6 @@
       "url": "https://www.ur-net.go.jp/chintai/kanto/saitama/50_1270_room.html?JKSS=000224405"
     },
     {
-      "key": "50_401_000061403",
-      "danchiId": "50_401_1",
-      "area": "朝霞市",
-      "pref": "埼玉県",
-      "danchiNm": "コンフォール東朝霞",
-      "place": "朝霞市仲町2-1ほか",
-      "traffic": "<li>東武東上線「朝霞」駅 徒歩1～4分</li><li>東武東上線「和光市」駅 徒歩18～21分</li><li>JR武蔵野線「北朝霞」駅 徒歩36～39分</li>",
-      "building": "6号棟",
-      "roomNo": "1403号室",
-      "rent": "126,900円",
-      "commonfee": "4,300円",
-      "type": "1K",
-      "floor": "14階",
-      "floorspace": "48㎡",
-      "madoriImg": "https://chintai.r6.ur-net.go.jp/chintai/img_madori/50/50_401/50_401_0-00-0006_B_RA_01_00002_s.gif",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/saitama/50_4011_room.html?JKSS=000061403"
-    },
-    {
       "key": "50_315_000050501",
       "danchiId": "50_315_0",
       "area": "和光市",
@@ -5059,24 +5023,6 @@
       "floorspace": "55㎡",
       "madoriImg": "https://sumai.r6.ur-net.go.jp//chintai/recruit/ArrNormal/10/50377/0000023/Jm/RA/Image/50_377_0-00-0023_Jm_RA_01_00007.gif",
       "url": "https://www.ur-net.go.jp/chintai/kanto/saitama/50_3770_room.html?JKSS=000230404"
-    },
-    {
-      "key": "50_405_000001005",
-      "danchiId": "50_405_0",
-      "area": "ふじみ野市",
-      "pref": "埼玉県",
-      "danchiNm": "ココネ上福岡",
-      "place": "ふじみ野市霞ヶ丘1-2-12",
-      "traffic": "<li>東武東上線「上福岡」駅 徒歩2分</li>",
-      "building": "",
-      "roomNo": "1005号室",
-      "rent": "145,100円",
-      "commonfee": "5,100円",
-      "type": "2LDK",
-      "floor": "10階",
-      "floorspace": "71㎡",
-      "madoriImg": "https://chintai.r6.ur-net.go.jp/chintai/img_madori/50/50_405/50_405_0-00-0000_gg_RA_01_00003_s.gif",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/saitama/50_4050_room.html?JKSS=000001005"
     }
   ]
 }
