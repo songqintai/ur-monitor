@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T01:02:40.969Z",
+  "lastUpdated": "2027-01-02T02:02:46.715Z",
   "total": 337,
   "rooms": [
     {
@@ -1875,24 +1875,6 @@
       "url": "https://www.ur-net.go.jp/chintai/kanto/chiba/30_1810_room.html?JKSS=013013506"
     },
     {
-      "key": "30_181_008003508",
-      "danchiId": "30_181_0",
-      "area": "千葉市美浜区",
-      "pref": "千葉県",
-      "danchiNm": "千葉幸町",
-      "place": "千葉市美浜区幸町2",
-      "traffic": "<li>京成千葉線「みどり台」駅 徒歩11～20分</li><li>JR京葉線「稲毛海岸」駅 徒歩19～23分</li><li>JR総武線「稲毛」駅 徒歩22～26分</li><li>京成千葉線「京成稲毛」駅 徒歩21～28分</li><li>JR総武線「西千葉」駅 徒歩14～26分</li><li>京成千葉線「西登戸」駅 徒歩10～24分</li>",
-      "building": "8-3号棟",
-      "roomNo": "508号室",
-      "rent": "48,500円",
-      "commonfee": "3,100円",
-      "type": "2DK",
-      "floor": "5階",
-      "floorspace": "45㎡",
-      "madoriImg": "https://chintai.r6.ur-net.go.jp/chintai/img_madori/30/30_181/30_181_0-08-0003_2D_RA_01_00007_s.gif",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/chiba/30_1810_room.html?JKSS=008003508"
-    },
-    {
       "key": "30_181_008004502",
       "danchiId": "30_181_0",
       "area": "千葉市美浜区",
@@ -1927,6 +1909,24 @@
       "floorspace": "40㎡",
       "madoriImg": "https://chintai.r6.ur-net.go.jp/chintai/img_madori/30/30_181/30_181_0-18-0001_2A_RA_01_00006_s.gif",
       "url": "https://www.ur-net.go.jp/chintai/kanto/chiba/30_1810_room.html?JKSS=018001202"
+    },
+    {
+      "key": "30_181_011018402",
+      "danchiId": "30_181_0",
+      "area": "千葉市美浜区",
+      "pref": "千葉県",
+      "danchiNm": "千葉幸町",
+      "place": "千葉市美浜区幸町2",
+      "traffic": "<li>京成千葉線「みどり台」駅 徒歩11～20分</li><li>JR京葉線「稲毛海岸」駅 徒歩19～23分</li><li>JR総武線「稲毛」駅 徒歩22～26分</li><li>京成千葉線「京成稲毛」駅 徒歩21～28分</li><li>JR総武線「西千葉」駅 徒歩14～26分</li><li>京成千葉線「西登戸」駅 徒歩10～24分</li>",
+      "building": "11-18号棟",
+      "roomNo": "402号室",
+      "rent": "50,100円",
+      "commonfee": "3,100円",
+      "type": "1LDK",
+      "floor": "4階",
+      "floorspace": "40㎡",
+      "madoriImg": "https://sumai.r6.ur-net.go.jp//chintai/recruit/ArrNormal/10/30181/0110018/1C/RA/Image/30_181_0-11-0018_1C_RA_01_00008.gif",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/chiba/30_1810_room.html?JKSS=011018402"
     },
     {
       "key": "30_263_000080102",
